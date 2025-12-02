@@ -1,0 +1,11 @@
+[package]
+name = "day7"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "day7"
+path = "main.rs"
+
+[dependencies]
+common = { path = "../common" }
